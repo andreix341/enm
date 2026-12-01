@@ -1,6 +1,6 @@
 # enm
 
-A script i made to quickly scan machines on HackTheBox.
+A script i made to quickly scan machines during pentesting.
 
 ---
 
