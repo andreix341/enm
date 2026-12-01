@@ -59,27 +59,27 @@ Install all required tools for your distro, then install the script.
 **Kali**
 
 ```bash
-apt update
-apt install nmap smbclient seclists ffuf wpscan evil-winrm netexec
+sudo apt update
+sudo apt install nmap smbclient seclists ffuf wpscan evil-winrm netexec
 ```
 
 **BlackArch**
 
 ```bash
-pacman -Syu nmap smbclient seclists ffuf wpscan evil-winrm netexec
+sudo pacman -Syu nmap smbclient seclists ffuf wpscan evil-winrm netexec
 ```
 
 **ParrotSec**
 
 ```bash
-apt update
-apt install nmap smbclient seclists ffuf wpscan evil-winrm netexec
+sudo apt update
+sudo apt install nmap smbclient seclists ffuf wpscan evil-winrm netexec
 ```
 
 **Install the script**
 
 ```bash
-git clone https://github.com/yourusername/enm.git
+git clone https://github.com/andreix341/enm.git
 cd enm
 
 sudo cp enm.sh /usr/bin/enm
