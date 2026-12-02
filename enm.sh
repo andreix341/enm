@@ -543,8 +543,11 @@ mod_web() {
 
   DIR_WL="/usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt"
   DNS_WL="/usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt"
-  [[ ! -f "$DIR_WL" ]] && DIR_WL="/usr/share/wordlists/dirb/common.txt"
-  [[ ! -f "$DNS_WL" ]] && DNS_WL="/usr/share/wordlists/dirb/common.txt"
+
+  if [[ ! -f "$DIR_WL" || ! -f "$DNS_WL" ]]; then
+    warn "SecLists wordlists not found - install SecLists in /usr/share/seclists"
+    return
+  fi
 
   WEB_IP="${DOMAIN:-$IP}"
 
