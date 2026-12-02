@@ -85,3 +85,5 @@ cd enm
 sudo cp enm.sh /usr/bin/enm
 sudo chmod 755 /usr/bin/enm
 ```
+
+> **Note:** Web scanning wordlists should be available under `/usr/share/seclists`.

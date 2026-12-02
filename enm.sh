@@ -541,8 +541,8 @@ mod_web() {
 
   info "ports: ${WEB_PORTS[*]}"
 
-  DIR_WL="/usr/share/wordlists/seclists/Discovery/Web-Content/raft-medium-directories.txt"
-  DNS_WL="/usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt"
+  DIR_WL="/usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt"
+  DNS_WL="/usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt"
   [[ ! -f "$DIR_WL" ]] && DIR_WL="/usr/share/wordlists/dirb/common.txt"
   [[ ! -f "$DNS_WL" ]] && DNS_WL="/usr/share/wordlists/dirb/common.txt"
 
